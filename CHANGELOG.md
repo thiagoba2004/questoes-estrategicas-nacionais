@@ -2,6 +2,49 @@
 
 Registro factual das alterações. Versão documental não equivale a aprovação de norma ou validação científica.
 
+## 2026-12-26 — Aprovação do Documento Fundador 1.0 e da Agenda de Pesquisa 1.1 (1.5)
+
+- Decisão expressa [QEN-DEC-001](00-documento-fundador/decisao-aprovacao-1.0.md), em 2026-12-26, transcrita integralmente no registro de decisão. Objeto deliberado: commit [b1055a7](https://github.com/thiagoba2004/questoes-estrategicas-nacionais/commit/b1055a790122f2df708a2f91537de7ff9c83b3ea); reauditoria QEN-AUD-005 identificada no [registro de proveniência](00-documento-fundador/proveniencia-auditorias.md).
+- Promovida a [versão 1.0](00-documento-fundador/vigência/documento-fundador-1.0.md) do Documento Fundador. Retirados os dois avisos iniciais da minuta, preenchidos os dois campos factuais de aprovação e corrigida a frase de proveniência C3-05 para “texto resultante da terceira candidata, que revisou a segunda, arquivada”. Corpo desde a tese central idêntico à minuta aprovada.
+- A expressão “documento fundador” passa a designar a versão 1.0 vigente; o [texto fundador original](00-documento-fundador/documento-fundador.md) conserva o blob `739941d3e5aabbb2954c7b5bf7a66bc2f68df733` e o estatuto de fonte histórica.
+- A [agenda 1.1](02-desenvolvimento-teorico/agenda-de-pesquisa.md) ocupa o caminho canônico. Corpo e sete hipóteses idênticos à proposta aprovada; apenas cabeçalho, estatuto, decisão e remissões ajustados (C3-04). A agenda 1.0 foi preservada byte a byte em `02-desenvolvimento-teorico/histórico/agenda-de-pesquisa-1.0.md`, blob `a9b97959cd8174df4e123a7902f4065c3894f602`. **Não foram corrigidos os três links relativos da cópia histórica**, pois isso quebraria a preservação integral. Para consultar a versão 1.0 com suas remissões funcionais, usar o [link permanente no commit de origem](https://github.com/thiagoba2004/questoes-estrategicas-nacionais/blob/b1055a790122f2df708a2f91537de7ff9c83b3ea/02-desenvolvimento-teorico/agenda-de-pesquisa.md).
+- Arquivados os quatro documentos da terceira candidatura, sem alteração de conteúdo e sem vigência retroativa:
+  - `00-documento-fundador/histórico/documento-fundador-1.0-candidata.3.md` — blob `68cfe0e53fcb3450c212f811f1ce5a2911f22b06`
+  - `00-documento-fundador/histórico/memorial-de-revisao-1.0-candidata.3.md` — blob `ccd0cd34dea33b3f9370932dde90c03b2572122a`
+  - `00-documento-fundador/histórico/agenda-de-pesquisa-1.1-candidata.3.md` — blob `f969914452dfd8718eceade64926463c706cdb0c`
+  - `00-documento-fundador/histórico/minuta-texto-vigencia-1.0.md` — blob `f5d5c9aacfe3cb0b37c7df267727882021cdbfd8`
+- Ressalvas C3-01 a C3-03 registradas para a versão 1.1. Teste estratégico exclusivamente experimental até sua resolução e a leitura externa das seções 2.2 e 9. Nenhuma hipótese validada empiricamente. Normas vigentes prevalecem; instruções, política, protocolo, matriz e glossário não alterados. As demais pendências de auditoria continuam abertas.
+
+### Destaque dos textos de promoção não abrangidos pela reauditoria
+
+A reauditoria não examinou previamente os textos finais de cabeçalho da agenda 1.1 e atualização do README. São destacados abaixo, conforme a autorização de promoção, para a conferência posterior.
+
+**Cabeçalho final da agenda 1.1** (transcrição em bloco, caminhos relativos ao arquivo da agenda):
+
+```markdown
+# Agenda de pesquisa estratégica
+
+**ID:** QEN-PES-001 | **Versão:** 1.1 | **Data de aprovação e início de uso:** 2026-12-26 | **Estado:** referência analítica aprovada, não normativa.
+
+**Base:** [agenda 1.0 arquivada](histórico/agenda-de-pesquisa-1.0.md), [Documento Fundador 1.0](../00-documento-fundador/vigência/documento-fundador-1.0.md), [matriz teórica](../01-fundamentacao-teorica/matriz-teorica.md) e [instruções aprovadas](../10-governanca/vigente/INSTRUCOES.md).
+
+**Elaboração:** IA do Projeto, em revisão própria de H01, H04, H05 e H07, conforme achado C2-05 da [reauditoria externa](../00-documento-fundador/proveniencia-auditorias.md). Justificativa: eliminar duplicidade de numeração e aumentar refutabilidade. Impacto: H01–H06 mantêm os códigos com redações revistas; H07 é acrescentada. A agenda 1.0 permanece preservada integralmente.
+
+**Aprovação:** [decisão expressa QEN-DEC-001, de 2026-12-26](../00-documento-fundador/decisao-aprovacao-1.0.md), com ressalvas C3-01 a C3-03. As hipóteses não foram testadas empiricamente; citar seus códigos com a versão da agenda.
+```
+
+**README — linhas novas ou substituídas** (caminhos relativos à raiz):
+
+```markdown
+| [Documento Fundador 1.0](00-documento-fundador/vigência/documento-fundador-1.0.md) | Referência teórico-conceitual e metodológica vigente desde 2026-12-26, aprovada com ressalvas; revisável, não dogma. |
+| [Texto fundador original](00-documento-fundador/documento-fundador.md) | Fonte histórica preservada integralmente. |
+| [Decisão de aprovação QEN-DEC-001](00-documento-fundador/decisao-aprovacao-1.0.md) | Registro da autorização expressa e das ressalvas de uso experimental. |
+| [Matriz teórica](01-fundamentacao-teorica/matriz-teorica.md) | Mapa de leitura derivado do texto fundador original, não validação das obras originais. |
+| [Agenda de pesquisa 1.1](02-desenvolvimento-teorico/agenda-de-pesquisa.md) | Referência analítica aprovada em 2026-12-26; hipóteses H01–H07 não demonstradas; não normativa. |
+
+Desde 2026-12-26, a expressão “documento fundador”, no uso referencial do Projeto, designa a versão 1.0 vigente; “texto fundador original” designa a fonte histórica. O teste estratégico tem uso exclusivamente experimental até a resolução dos achados C3-01 a C3-03 e a leitura externa das seções 2.2 e 9. As instruções e normas vigentes prevalecem e não foram modificadas por esta aprovação. A matriz e o glossário conservam sua proveniência até revisão própria.
+```
+
 ## 2026-12-25 — Terceira candidata do documento fundador (1.4)
 
 - Publicada QEN-FUN-001, versão 1.0-candidata.3, pendente de aprovação, com revisão restrita a C2-01 a C2-07 da reauditoria de a0506e2.

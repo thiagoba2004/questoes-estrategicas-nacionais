@@ -8,16 +8,20 @@ O Projeto distingue demandas conjunturais, problemas de política pública, desa
 
 | Documento | Função e estatuto |
 |---|---|
-| [Documento fundador](00-documento-fundador/documento-fundador.md) | Fonte original preservada; referência intelectual, não dogma. |
+| [Documento Fundador 1.0](00-documento-fundador/vigência/documento-fundador-1.0.md) | Referência teórico-conceitual e metodológica vigente desde 2026-12-26, aprovada com ressalvas; revisável, não dogma. |
+| [Texto fundador original](00-documento-fundador/documento-fundador.md) | Fonte histórica preservada integralmente. |
+| [Decisão de aprovação QEN-DEC-001](00-documento-fundador/decisao-aprovacao-1.0.md) | Registro da autorização expressa e das ressalvas de uso experimental. |
 | [Instruções da IA](10-governanca/vigente/INSTRUCOES.md) | Instruções aprovadas, versão 1.0, vigentes no acervo. |
-| [Matriz teórica](01-fundamentacao-teorica/matriz-teorica.md) | Mapa de leitura derivado do fundador, não validação das obras originais. |
-| [Agenda de pesquisa](02-desenvolvimento-teorico/agenda-de-pesquisa.md) | Questões abertas e hipóteses de trabalho; não conclusões. |
+| [Matriz teórica](01-fundamentacao-teorica/matriz-teorica.md) | Mapa de leitura derivado do texto fundador original, não validação das obras originais. |
+| [Agenda de pesquisa 1.1](02-desenvolvimento-teorico/agenda-de-pesquisa.md) | Referência analítica aprovada em 2026-12-26; hipóteses H01–H07 não demonstradas; não normativa. |
 | [Glossário analítico](03-glossario-e-taxonomia/glossario-analitico.md) | Sistematização de conceitos, não norma terminológica. |
 | [Política de governança documental](10-governanca/vigente/politica-de-governanca-documental.md) | Norma de governança aprovada, versão 1.0, vigente desde 2026-12-25. |
 | [Protocolo de análise estratégica](10-governanca/vigente/protocolo-de-analise-estrategica.md) | Protocolo metodológico aprovado, versão 1.0, vigente desde 2026-12-25. |
 | [Histórico de mudanças](CHANGELOG.md) | Registro factual da evolução documental. |
 
 ## Organização e uso
+
+Desde 2026-12-26, a expressão “documento fundador”, no uso referencial do Projeto, designa a versão 1.0 vigente; “texto fundador original” designa a fonte histórica. O teste estratégico tem uso exclusivamente experimental até a resolução dos achados C3-01 a C3-03 e a leitura externa das seções 2.2 e 9. As instruções e normas vigentes prevalecem e não foram modificadas por esta aprovação. A matriz e o glossário conservam sua proveniência até revisão própria.
 
 As normas do Projeto ficam em `10-governanca/`, com os estados `candidata/`, `vigente/` e `histórico/`. Documentos analíticos, fontes preservadas e registros descritivos não adquirem força normativa por estarem publicados neste repositório. A criação de outros diretórios depende de produção efetiva que justifique sua existência.
 
