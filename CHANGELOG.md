@@ -2,6 +2,14 @@
 
 Registro factual das alterações. Versão documental não equivale a aprovação de norma ou validação científica.
 
+## 2026-12-25 — Segunda candidata do documento fundador (1.3)
+
+- Publicada QEN-FUN-001, versão 1.0-candidata.2, pendente de aprovação; nenhuma promoção à vigência.
+- Incorporadas seis correções sugeridas pela auditoria externa: regra de decisão, hipóteses refutáveis, tese e limites dos autores, tempo longo e autonomia decisória, plano de transição e memorial de revisão não independente.
+- A candidata.1 e seu parecer foram movidos sem alteração para `00-documento-fundador/histórico/`, como proposta substituída antes de deliberação e nunca vigente. Origem: commit [f6a4e5a](https://github.com/thiagoba2004/questoes-estrategicas-nacionais/commit/f6a4e5ae47b75b47e18516aec26830a46305fb14).
+- A proposta de agenda 1.1, com H01–H07 idênticas às da candidata, foi publicada separadamente para deliberação conjunta. A agenda 1.0, as instruções e normas, a matriz, o glossário, o README e o texto fundador original permanecem inalterados.
+- Pendentes de aprovação expressa: unificação definitiva das hipóteses e novo referente da expressão documento fundador. Fontes e achados remanescentes explicitados no memorial. Nenhuma configuração nativa do ChatGPT modificada.
+
 ## 2026-12-25 — Revisão candidata do documento fundador (1.2)
 
 - Por solicitação expressa do responsável, criada a estrutura `00-documento-fundador/candidata/`, `vigência/` e `histórico/`; os dois últimos estados são mantidos por arquivos técnicos vazios.
