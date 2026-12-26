@@ -2,6 +2,14 @@
 
 Registro factual das alterações. Versão documental não equivale a aprovação de norma ou validação científica.
 
+## 2026-12-25 — Revisão candidata do documento fundador (1.2)
+
+- Por solicitação expressa do responsável, criada a estrutura `00-documento-fundador/candidata/`, `vigência/` e `histórico/`; os dois últimos estados são mantidos por arquivos técnicos vazios.
+- Publicada proposta QEN-FUN-001, versão 1.0-candidata.1, e parecer crítico associado QEN-FUN-001-REV-001, ambos pendentes de avaliação; nenhum documento promovido à vigência.
+- Revisão substantiva de conceitos, critérios de relevância estratégica, fundamentação, capacidades, riscos, legitimidade, metodologia e agenda brasileira. Fontes e limites registrados nos documentos.
+- Original mantido integralmente no caminho anterior, blob 739941d3e5aabbb2954c7b5bf7a66bc2f68df733; commit de referência 087add9900b2ecc0aa2532f7fc445869ffb09fe4.
+- Normas, instruções, matriz teórica, glossário e agenda não alterados. Nenhuma configuração nativa do ChatGPT modificada.
+
 ## 2026-12-25 — Aprovação e consolidação normativa (1.1)
 
 - Decisão do responsável pelo Projeto: aprovação expressa de QEN-NOR-002 e QEN-NOR-003, registrada na conversa de implantação pela manifestação “Aprovo.”, em resposta à apresentação dos dois documentos candidatos.
