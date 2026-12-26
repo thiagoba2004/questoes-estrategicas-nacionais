@@ -2,6 +2,14 @@
 
 Registro factual das alterações. Versão documental não equivale a aprovação de norma ou validação científica.
 
+## 2026-12-25 — Terceira candidata do documento fundador (1.4)
+
+- Publicada QEN-FUN-001, versão 1.0-candidata.3, pendente de aprovação, com revisão restrita a C2-01 a C2-07 da reauditoria de a0506e2.
+- Teste estratégico: quatro fins nacionais, magnitude obrigatória, persistência ou difícil recomposição, exclusão e precaução coerentes. Hipóteses H01, H04, H05 e H07 reescritas; H02, H03 e H06 preservadas. Proposta de agenda 1.1-candidata.3 tem tabela idêntica.
+- Plano de transição deslocado para o memorial, com minuta integral do texto destinado à vigência, caminhos de ambas as agendas e tratamento da precedência normativa. Registro de proveniência identifica os quatro anexos de auditoria por SHA-256 e localizadores disponíveis, sem republicação integral.
+- Candidata.2, memorial e proposta de agenda anteriores movidos para `00-documento-fundador/histórico/`, reutilizando seus blobs sem alteração. Commit de origem: [a0506e2](https://github.com/thiagoba2004/questoes-estrategicas-nacionais/commit/a0506e26213ec0c12a05b6cd8bf2fe3c58f99d49).
+- Original, agenda 1.0, README, normas, instruções, matriz e glossário inalterados. Não houve aprovação, promoção, mudança de referente ou alteração de configuração nativa. Achados adiados permanecem registrados no memorial.
+
 ## 2026-12-25 — Segunda candidata do documento fundador (1.3)
 
 - Publicada QEN-FUN-001, versão 1.0-candidata.2, pendente de aprovação; nenhuma promoção à vigência.
