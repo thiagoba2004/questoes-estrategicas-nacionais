@@ -2,6 +2,15 @@
 
 Registro factual das alterações. Versão documental não equivale a aprovação de norma ou validação científica.
 
+## 2026-12-25 — Aprovação e consolidação normativa (1.1)
+
+- Decisão do responsável pelo Projeto: aprovação expressa de QEN-NOR-002 e QEN-NOR-003, registrada na conversa de implantação pela manifestação “Aprovo.”, em resposta à apresentação dos dois documentos candidatos.
+- QEN-NOR-002 (política de governança documental) e QEN-NOR-003 (protocolo de análise estratégica nacional) promovidos à versão 1.0, vigentes desde 2026-12-25.
+- Promoção sem alteração substantiva do conteúdo aprovado: atualização de versão, estado, registro da decisão e cláusula de vigência.
+- Versões candidatas 0.1 preservadas integralmente em `10-governanca/histórico/`, como propostas encerradas por aprovação, nunca anteriormente vigentes. Proveniência: commit [985ca6823f55](https://github.com/thiagoba2004/questoes-estrategicas-nacionais/commit/985ca6823f55b263ca03dc05b2f215ee0f98f4b8).
+- Índice README atualizado; `candidata/` mantida por arquivo técnico vazio; não há candidatas pendentes.
+- Instruções da IA e documento fundador inalterados. Nenhuma configuração nativa do ChatGPT modificada.
+
 ## 2026-12-25 — Implantação documental inicial (1.0)
 
 - Inicialização do repositório e apresentação da missão no README.

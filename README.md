@@ -13,8 +13,8 @@ O Projeto distingue demandas conjunturais, problemas de política pública, desa
 | [Matriz teórica](01-fundamentacao-teorica/matriz-teorica.md) | Mapa de leitura derivado do fundador, não validação das obras originais. |
 | [Agenda de pesquisa](02-desenvolvimento-teorico/agenda-de-pesquisa.md) | Questões abertas e hipóteses de trabalho; não conclusões. |
 | [Glossário analítico](03-glossario-e-taxonomia/glossario-analitico.md) | Sistematização de conceitos, não norma terminológica. |
-| [Política de governança documental](10-governanca/candidata/politica-de-governanca-documental.md) | Proposta normativa para aprovação expressa. |
-| [Protocolo de análise estratégica](10-governanca/candidata/protocolo-de-analise-estrategica.md) | Desenvolvimento metodológico candidato. |
+| [Política de governança documental](10-governanca/vigente/politica-de-governanca-documental.md) | Norma de governança aprovada, versão 1.0, vigente desde 2026-12-25. |
+| [Protocolo de análise estratégica](10-governanca/vigente/protocolo-de-analise-estrategica.md) | Protocolo metodológico aprovado, versão 1.0, vigente desde 2026-12-25. |
 | [Histórico de mudanças](CHANGELOG.md) | Registro factual da evolução documental. |
 
 ## Organização e uso
